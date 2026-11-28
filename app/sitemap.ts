@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { POSTS } from "./blog/posts";
 import { SITE_URL } from "./site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -9,11 +10,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
       images: [
-        `${SITE_URL}/japan_trip_phase_view.png`,
-        `${SITE_URL}/film_signature.png`,
-        `${SITE_URL}/phase_diary.png`,
+        `${SITE_URL}/screenshots/example-phase-list.png`,
+        `${SITE_URL}/screenshots/example-timeline.png`,
+        `${SITE_URL}/screenshots/example-diary.png`,
       ],
     },
+    {
+      url: `${SITE_URL}/blog`,
+      lastModified: new Date(
+        Math.max(...POSTS.map((post) => Date.parse(post.dateModified))),
+      ),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...POSTS.map((post) => ({
+      url: `${SITE_URL}/blog/${post.slug}`,
+      lastModified: new Date(post.dateModified),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      images: [`${SITE_URL}${post.image}`],
+    })),
     {
       url: `${SITE_URL}/privacy`,
       lastModified: new Date(),

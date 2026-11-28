@@ -70,13 +70,15 @@ export default async function Home() {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: SITE_NAME,
+    alternateName: "PhaseRoll: Photo Album Journal",
     url: SITE_URL,
     description: SITE_DESCRIPTION,
     applicationCategory: "LifestyleApplication",
     operatingSystem: "iOS",
     isAccessibleForFree: true,
     featureList: [
-      "Photo and video memory journals",
+      "Photo album journal organized by life chapters (Phases)",
+      "Photo and video albums arranged day by day",
       "Behind the Memory prompts for photos and videos",
       "Text or voice stories attached to media",
       "Pro journal entries and milestones",
@@ -109,6 +111,7 @@ export default async function Home() {
           <div className="frame__inner hero__inner">
             <ParallaxText className="hero__head">
               <Logo className="logo--hero" priority />
+              <p className="caption hero__kicker">The photo album journal</p>
               <h1 className="display-xl hero__title" id="hero-title">
                 <span className="motto-word">Remember</span>{" "}
                 <span className="motto-word">life</span>{" "}
@@ -117,7 +120,8 @@ export default async function Home() {
               </h1>
               <div className="hero-copy measure-52">
                 <p className="hero-caption mute">
-                  Create a Phase for any chapter of your life like{" "}
+                  PhaseRoll is a photo album journal for the best phases of
+                  your life. Create a Phase like{" "}
                   <span className="border-l-2 border-pink-500 pl-1 font-medium text-pink-500">
                     Japan Trip 2026
                   </span>{" "}
@@ -125,33 +129,18 @@ export default async function Home() {
                   <span className="border-l-2 border-orange-500 pl-1 font-medium text-orange-500">
                     Our First Home
                   </span>
-                  . As the chapter unfolds, save the photos and videos you&rsquo;ll
-                  want to return to, then add your own words or voice so you
-                  never forget why each one mattered.
+                  , fill it with the photos and videos you&rsquo;ll want to
+                  return to, then write or record the story behind each one so
+                  you never forget why it mattered.
                 </p>
               </div>
               <DownloadLinks />
-              <aside className="hero-social">
-                <p>
-                  PhaseRoll is available on iOS. Follow the story as we shape
-                  what comes next.
-                </p>
-                <nav aria-label="Follow PhaseRoll">
-                  <a
-                    href="https://x.com/phaseroll"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Follow on X
-                  </a>
-                  <a
-                    href="https://instagram.com/phaseroll"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Follow on Instagram
-                  </a>
-                </nav>
+              <aside className="hero-social" aria-label="From the blog">
+                <p className="hero-social__label">From the blog</p>
+                <Link href="/blog/photo-album-journal-baby-couple-travel-memories">
+                  Why a photo album journal is the best way to keep newborn,
+                  couple, and travel memories&nbsp;&rarr;
+                </Link>
               </aside>
             </ParallaxText>
 
@@ -168,14 +157,13 @@ export default async function Home() {
           >
             <div className="frame__inner frame__inner--narrow">
               <h2 className="display-l" id="problem">
-                Albums organize photos. PhaseRoll preserves{" "}
+                Albums keep photos. A photo album journal keeps{" "}
                 <span className="em">why they mattered.</span>
               </h2>
               <p className="body mute measure-60">
-                PhaseRoll brings photo albums, journaling, and progress tracking
-                together in one memory app, preserving not just photos and
-                videos, but the stories, milestones, and voices that
-                give them meaning.
+                PhaseRoll is a photo album and a journal on the same page. Every
+                photo and video lives inside a chapter of your life, right next
+                to the stories, milestones, and voices that give it meaning.
               </p>
               <div className="difference-grid">
                 <article className="difference-card difference-card--album">
@@ -224,7 +212,7 @@ export default async function Home() {
                     </div>
                   </div>
                   <div className="difference-card__copy">
-                    <p className="caption">A Phase</p>
+                    <p className="caption">A photo album journal</p>
                     <h3>A chapter you can return to</h3>
                     <p>
                       A title, cover, story, and sub-phases, with the memories,
@@ -311,8 +299,8 @@ export default async function Home() {
                 Everything an album <span className="em">leaves out.</span>
               </h2>
               <p className="body measure-52">
-                Keep each chapter together day by day, preserve the story
-                behind every photo or video, and deepen it with sub-phases,
+                A photo album journal keeps each chapter together day by day,
+                holds the story behind every photo or video, and deepens it with sub-phases,
                 journals, goals, milestones, and weekly reflections.
               </p>
             </div>
@@ -365,8 +353,8 @@ export default async function Home() {
                 Get the <span className="em">first</span> roll.
               </h2>
               <p className="body mute measure-60">
-                Turn your camera roll into chapters. Download PhaseRoll on
-                the App Store and start preserving your memories today.
+                Turn your camera roll into a photo album journal. Download
+                PhaseRoll on the App Store and start your first chapter today.
               </p>
               <DownloadLinks />
             </div>
@@ -392,6 +380,11 @@ export default async function Home() {
               </span>
             </div>
             <ul className="footer__links">
+              <li>
+                <Link className="footer__link" href="/blog">
+                  Blog
+                </Link>
+              </li>
               <li>
                 <Link className="footer__link" href="/privacy">
                   Privacy

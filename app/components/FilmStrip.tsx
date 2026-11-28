@@ -10,9 +10,9 @@ const FRAMES = [
     copy: "Preserve the story behind a photo or video in text or voice, so the meaning stays with the memory.",
   },
   {
-    tier: "Pro",
-    title: "Chapter goals",
-    copy: "Keep the things you hope to do alongside the memories you’re making, and mark the moments you get there as part of your story.",
+    tier: "Free",
+    title: "Monthly recaps",
+    copy: "Every month closes like a chapter. Its photos come back together as one collage, a single page to look over before the next month begins.",
   },
   {
     tier: "Pro",

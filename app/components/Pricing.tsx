@@ -79,6 +79,10 @@ function plansForMarket(market: PricingMarket): Plan[] {
         { name: "Photo and video memories" },
         { name: "Behind the Memory, in text or voice" },
         {
+          name: "Monthly recaps",
+          description: "A collage of your photos from each month.",
+        },
+        {
           name: "Camera Styles",
           description: "Original and Everyday Film",
         },
@@ -121,7 +125,8 @@ export function Pricing({ market }: PricingProps) {
             A plan for every <span className="em">budget.</span>
           </h2>
           <p className="body measure-52">
-            Photos, videos, and the stories behind them are free. Go Pro for
+            Photos, videos, the stories behind them, and monthly recaps are
+            free. Go Pro for
             sub-phases, journals, milestones, chapter goals, weekly reflections,
             Future Capsules, and nostalgic Camera Styles.
           </p>
@@ -195,9 +200,8 @@ export function Pricing({ market }: PricingProps) {
               {pricing.rollCall} <span>per event</span>
             </p>
             <p>
-              Up to 50 contributors. Photos, videos, voice notes, and surprise
-              notes. Guests join free. A separate one-time purchase, not included
-              in Pro.
+              Up to 50 contributors. Photos, videos, and voice notes. Guests
+              join free. A separate one-time purchase, not included in Pro.
             </p>
             <span className="roll-call-offer__barcode" aria-hidden="true" />
           </div>

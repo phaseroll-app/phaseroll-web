@@ -6,6 +6,6 @@ export const SITE_NAME = "PhaseRoll";
 export const APP_STORE_URL =
   "https://apps.apple.com/us/app/phaseroll-all-in-one-memories/id6809026797";
 export const SITE_TITLE =
-  "PhaseRoll | All-in-One Memory App for Life's Best Phases";
+  "PhaseRoll | Photo Album Journal App for Every Chapter of Life";
 export const SITE_DESCRIPTION =
-  "Preserve life's chapters with photos, videos, stories in text or voice, journals, milestones, chapter goals, weekly reflections, and Future Capsules.";
+  "PhaseRoll is a photo album journal for iPhone. Turn photos and videos into chapter-by-chapter albums, then write or record the story behind each one, from a newborn's first year to a trip abroad.";

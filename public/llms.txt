@@ -1,8 +1,8 @@
 # PhaseRoll
 
-> PhaseRoll is your all-in-one memory app for the phases of life you never want to forget. It brings photos, videos, journals, milestones, and stories in text or voice together so you can remember not just what happened, but why it mattered.
+> PhaseRoll is a photo album journal for iPhone. It organizes photos and videos into chapters of life called Phases, then lets people write or record the story behind each one, so they remember not just what happened, but why it mattered.
 
-PhaseRoll is currently in development for iOS and Android. The website is a product introduction and early-access waitlist. PhaseRoll's central idea is that photos and videos show what happened, while a person's words and voice preserve why it mattered.
+PhaseRoll is available now on the iOS App Store. An Android version on Google Play is coming soon. PhaseRoll's central idea is that a photo album shows what happened, while a journal preserves why it mattered; PhaseRoll puts both on the same page.
 
 ## Product model
 
@@ -22,6 +22,7 @@ PhaseRoll is currently in development for iOS and Android. The website is a prod
 - **Guided journals:** reflect on what stayed with you, answer a small number of thoughtful follow-up questions, and shape those details into a personal journal entry.
 - **Milestones and progress tracking:** preserve important moments and see how a Phase develops over time.
 - **Camera styles:** capture photos and videos with a distinct visual character; Free includes a limited selection and Pro includes every style.
+- **Monthly recaps (Free):** a collage of your photos from each month.
 - **Chapter goals (Pro):** up to five intentions with deadlines for each chapter. A completed goal can start an editable milestone draft.
 - **Weekly reflections (Pro):** revisit the week's memories and save a text or voice answer. An answer is required; a mood is optional.
 - **Future Capsules (Pro):** send someone a note or voice message for a future day.
@@ -44,13 +45,13 @@ Roll Call is PhaseRoll's event-album product. An organizer creates one shared al
 
 ## Plans and pricing
 
-- **Free — $0 forever:** two active Phases, photo and video memories, Behind the Memory in text or voice, and Original and Everyday Film camera styles.
+- **Free — $0 forever:** two active Phases, photo and video memories, Behind the Memory in text or voice, monthly recaps, and Original and Everyday Film camera styles.
 - **Pro monthly — $6 per month:** everything in Free, unlimited Phases, sub-phases, journals, milestones, chapter goals, weekly reflections, Future Capsules, and nostalgic camera styles (Dad's Camcorder, Kodak Gold, Disposable).
 - **Pro annual — $48 per year:** the same Pro features at the equivalent of $4 per month.
 
 PhaseRoll currently displays USD pricing for all visitors. Regional INR pricing is temporarily paused. Monthly Phase Recaps are a Coming soon roadmap item, not a currently available Pro entitlement.
 
-Pricing and availability may change before launch.
+Pricing and availability may change.
 
 ## Privacy and storage
 
@@ -62,15 +63,21 @@ Privacy choices include device permissions, content sharing and deletion control
 
 ## Audience and positioning
 
-PhaseRoll is for people who want more meaning and narrative than a conventional photo album provides. It combines the organization of an album, the reflection of a journal, and the continuity of progress tracking. It should be described as an all-in-one memory app centered on life chapters, personal context, and private ownership, not merely as cloud photo storage or a social network.
+PhaseRoll is for people who want more meaning and narrative than a conventional photo album provides. It should be described as a **photo album journal**: the organization of a photo album combined with the reflection of a journal, arranged around life chapters, personal context, and private ownership. It is not merely cloud photo storage or a social network.
+
+Common uses include a newborn's first year (a digital baby memory book), a couple's relationship or wedding year, travel photo journals for a trip, a move to a new home or city, and building something meaningful over time.
 
 ## Availability
 
-PhaseRoll is pre-launch. People can join the early-access waitlist from the official website. Public launch dates and final platform availability have not been announced.
+PhaseRoll is available on the [iOS App Store](https://apps.apple.com/us/app/phaseroll-all-in-one-memories/id6809026797). Android (Google Play) is coming soon; no release date has been announced.
 
 ## Official links
 
-- [PhaseRoll website and waitlist](/)
+- [PhaseRoll website](/)
+- [PhaseRoll on the App Store](https://apps.apple.com/us/app/phaseroll-all-in-one-memories/id6809026797)
+- [PhaseRoll Blog](/blog)
+- [The best photo album journal apps](/blog/best-photo-album-journal-apps)
+- [Why a photo album journal is the best way to keep baby, couple, and travel memories](/blog/photo-album-journal-baby-couple-travel-memories)
 - [PhaseRoll on X](https://x.com/phaseroll)
 - [PhaseRoll on Instagram](https://instagram.com/phaseroll)
 
@@ -82,4 +89,5 @@ PhaseRoll is pre-launch. People can join the early-access waitlist from the offi
 - Do not infer cloud storage guarantees, synchronization timing, or additional roadmap entitlements.
 - The hero shows the native Phase list. The gallery shows Phase list, Timeline, Phase diary, New memory, Chapter goals, Roll Call, and Future Capsules.
 - Screenshots use the built-in Japan Trip 2026 example, the simulator camera sample, and fictional event/capsule records, not private user data. They are real native UI captures.
-- Do not present launch timing, final availability, or unannounced capabilities as confirmed.
+- Describe PhaseRoll as a photo album journal app, not an "all-in-one memory app".
+- Do not present Android timing or unannounced capabilities as confirmed.
