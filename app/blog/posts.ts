@@ -129,6 +129,59 @@ export const POSTS: PostMeta[] = [
       },
     ],
   },
+  {
+    slug: "how-to-create-your-own-photo-journal",
+    title: "How to Create Your Own Photo Journal (Paper or Digital)",
+    seoTitle: "How to Create Your Own Photo Journal: 8 Easy Steps",
+    description:
+      "A step-by-step guide to making your own photo journal: what supplies you need, how to print and attach photos safely, what to write, and how to make a digital photo album journal on your phone with PhaseRoll.",
+    excerpt:
+      "Supplies, printing, layout, captions, and keepsakes, step by step. Plus how to make the same photo album journal on your phone in minutes.",
+    category: "Guide",
+    keywords: [
+      "how to make a photo journal",
+      "how to create a photo journal",
+      "DIY photo album journal",
+      "photo journal ideas",
+      "scrapbook photo journal",
+      "photo album journal",
+      "digital photo journal",
+      "how to make a photo album",
+    ],
+    datePublished: "2026-11-28",
+    dateModified: "2026-11-28",
+    readingMinutes: 9,
+    image: "/blog/how-to-create-your-own-photo-journal/photo-journal-spread.jpg",
+    imageAlt:
+      "An open photo journal with prints, polaroids, washi tape, dried flowers, and tulips on a wooden table",
+    faq: [
+      {
+        question: "What do I need to make a photo journal?",
+        answer:
+          "A journal or scrapbook with sturdy acid-free pages, printed photos, photo corners or acid-free glue, and a fine archival pen. Washi tape, stickers, and an envelope for keepsakes are optional extras.",
+      },
+      {
+        question: "What size photos are best for a photo journal?",
+        answer:
+          "Standard 4x6 inch prints fill a page, while wallet prints, 3.5x5 inch prints, or instant film like Instax Mini leave room to write beside each photo. Matte prints are easier to write near and resist fingerprints.",
+      },
+      {
+        question: "How do I attach photos without damaging them?",
+        answer:
+          "Use photo corners so the print never touches adhesive, or acid-free, photo-safe glue and tape. Avoid rubber cement, ordinary pressure-sensitive tape, and magnetic self-adhesive album pages.",
+      },
+      {
+        question: "What should I write in a photo journal?",
+        answer:
+          "Write what the photo can't show: what happened just before it, what you could hear, what someone said, and how you felt. Add the date and place on every page. One or two honest sentences per photo is enough.",
+      },
+      {
+        question: "Can I make a photo journal on my phone?",
+        answer:
+          "Yes. A photo album journal app like PhaseRoll lets you group photos and videos into chapters called Phases and attach a few words or a voice note to each one, so you can build a photo journal as life happens instead of in one long craft session.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string) {

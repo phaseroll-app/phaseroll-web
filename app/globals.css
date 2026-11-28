@@ -2547,6 +2547,44 @@ a.download-links__store:hover {
   line-height: 1;
 }
 
+.article__body > .article__figure {
+  margin-block: 2.25rem;
+}
+
+.article__figure-frames {
+  display: grid;
+  gap: 0.625rem;
+}
+
+.article__figure--pair .article__figure-frames {
+  grid-template-columns: 1fr 1fr;
+}
+
+.article__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 1rem;
+  object-fit: cover;
+  background: var(--whisper);
+}
+
+.article__figure--pair img {
+  aspect-ratio: 4 / 5;
+}
+
+.article__figure figcaption {
+  margin-top: 0.75rem;
+  color: var(--mute);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.article__credit a {
+  color: inherit;
+}
+
 .article__cta {
   border: 1.5px solid transparent;
   background:
