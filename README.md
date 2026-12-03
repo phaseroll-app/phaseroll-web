@@ -287,7 +287,7 @@ The landing page retains these launch prices:
 | Plan | Price | Terms |
 | --- | --- | --- |
 | Free | $0 | Two active Phases, photo/video memories, Behind the Memory in text or voice, Original and Everyday Film. |
-| Pro monthly | $6/month | Unlimited Phases, sub-phases, journals, milestones, chapter goals, weekly reflections, Future Capsules, nostalgic camera styles. |
+| Pro monthly | $6/month | Unlimited Phases, sub-phases, journals, milestones, goals, weekly reflections, Future Capsules, nostalgic camera styles. |
 | Pro annual | $48/year ($4/month) | The same Pro features, billed annually. |
 | Roll Call | $25/event | One event with up to 50 contributors; guests join free. A separate one-time purchase, not included in Pro. |
 
@@ -298,17 +298,14 @@ entitlements. Future Capsules is available and is not marked Coming soon.
 
 ## Product Mockups
 
-The hero shows the latest native Phase list with the **Japan Trip 2026** example.
-The "Inside the app" gallery includes Phase list, Timeline, Phase diary, New
-memory, Chapter goals, Roll Call, and Future Capsules, in that order.
+The hero shows the native Phase list. The "Inside the app" gallery follows the
+1.0.6 screenshot sequence: Phases, Phase diary, Behind the Memory, Timeline,
+Journal, Milestone, Weekly reflections, Roll Call, Monthly recaps, and Future Capsules.
 `ScreenshotGallery` supports swipe, keyboard scrolling, and previous/next controls
 without shrinking the existing phone frames.
 
-The captures in `public/screenshots/` come from the actual iOS simulator UI,
-not HTML recreations. Phase screens use the built-in Japan example, New memory
-uses the app's simulator camera sample, and Roll Calls and Future Capsules use
-fictional demo records supplied in memory. No records were created on the server,
-and temporary capture overrides were restored. Never use private user data.
+The numbered WebP files in `public/screenshots/` are unframed 1206 × 2622 iPhone
+simulator captures. Use demo content for public screenshots, never private user data.
 
 ## Project Commands
 

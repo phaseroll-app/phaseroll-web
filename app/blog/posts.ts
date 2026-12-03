@@ -40,8 +40,8 @@ export const POSTS: PostMeta[] = [
     datePublished: "2026-11-28",
     dateModified: "2026-11-28",
     readingMinutes: 12,
-    image: "/screenshots/example-timeline.png",
-    imageAlt: "A PhaseRoll photo album journal for a Japan trip, arranged by day",
+    image: "/screenshots/04-timeline.webp",
+    imageAlt: "Photo memories arranged by day on the PhaseRoll timeline",
     faq: [
       {
         question: "What is a photo album journal?",
@@ -99,7 +99,7 @@ export const POSTS: PostMeta[] = [
     datePublished: "2026-11-28",
     dateModified: "2026-11-28",
     readingMinutes: 10,
-    image: "/screenshots/example-diary.png",
+    image: "/screenshots/02-diary-memories.webp",
     imageAlt: "A PhaseRoll Phase diary with photos and the story behind them",
     faq: [
       {

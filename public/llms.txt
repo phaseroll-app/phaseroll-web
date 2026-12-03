@@ -23,7 +23,7 @@ PhaseRoll is available now on the iOS App Store. An Android version on Google Pl
 - **Milestones and progress tracking:** preserve important moments and see how a Phase develops over time.
 - **Camera styles:** capture photos and videos with a distinct visual character; Free includes a limited selection and Pro includes every style.
 - **Monthly recaps (Free):** a collage of your photos from each month.
-- **Chapter goals (Pro):** up to five intentions with deadlines for each chapter. A completed goal can start an editable milestone draft.
+- **Goals (Pro):** up to five intentions with deadlines for each chapter. A completed goal can start an editable milestone draft.
 - **Weekly reflections (Pro):** revisit the week's memories and save a text or voice answer. An answer is required; a mood is optional.
 - **Future Capsules (Pro):** send someone a note or voice message for a future day.
 - **Roll Call:** create a shared event album that guests can join through a link and contribute to without paying.
@@ -46,7 +46,7 @@ Roll Call is PhaseRoll's event-album product. An organizer creates one shared al
 ## Plans and pricing
 
 - **Free — $0 forever:** two active Phases, photo and video memories, Behind the Memory in text or voice, monthly recaps, and Original and Everyday Film camera styles.
-- **Pro monthly — $6 per month:** everything in Free, unlimited Phases, sub-phases, journals, milestones, chapter goals, weekly reflections, Future Capsules, and nostalgic camera styles (Dad's Camcorder, Kodak Gold, Disposable).
+- **Pro monthly — $6 per month:** everything in Free, unlimited Phases, sub-phases, journals, milestones, goals, weekly reflections, Future Capsules, and nostalgic camera styles (Dad's Camcorder, Kodak Gold, Disposable).
 - **Pro annual — $48 per year:** the same Pro features at the equivalent of $4 per month.
 
 PhaseRoll currently displays USD pricing for all visitors. Regional INR pricing is temporarily paused. Monthly Phase Recaps are a Coming soon roadmap item, not a currently available Pro entitlement.
@@ -55,7 +55,7 @@ Pricing and availability may change.
 
 ## Privacy and storage
 
-On Apple devices, personal photos and videos use app-managed device storage and private iCloud when available. Offline memories are not published or synchronized until those steps complete. PhaseRoll's service stores account and library metadata, written stories, chapter goals, and weekly reflections. Google Cloud Storage holds Roll Call media, Behind the Memory voice notes uploaded for transcription, weekly reflection recordings, and Future Capsule recordings.
+On Apple devices, personal photos and videos use app-managed device storage and private iCloud when available. Offline memories are not published or synchronized until those steps complete. PhaseRoll's service stores account and library metadata, written stories, goals, and weekly reflections. Google Cloud Storage holds Roll Call media, Behind the Memory voice notes uploaded for transcription, weekly reflection recordings, and Future Capsule recordings.
 
 Behind the Memory and Roll Call voice notes may be automatically transcribed using OpenAI. Current reflection and capsule save flows do not request transcription. Capsule titles, sender names, and opening dates are visible to recipients before the message opens; attaching a Phase does not share that Phase. "Sealed" means timed access, not end-to-end encryption.
 
@@ -88,7 +88,7 @@ PhaseRoll is available on the [iOS App Store](https://apps.apple.com/us/app/phas
 - Use **Phase** for a life chapter and **Roll Call** for the shared event-album product.
 - Distinguish Free features, Pro subscription features, and the separate Roll Call purchase.
 - Do not infer cloud storage guarantees, synchronization timing, or additional roadmap entitlements.
-- The hero shows the native Phase list. The gallery shows Phase list, Timeline, Phase diary, New memory, Chapter goals, Roll Call, and Future Capsules.
+- The hero shows the native Phase list. The gallery shows Phase list, Timeline, Phase diary, New memory, Goals, Roll Call, and Future Capsules.
 - Screenshots use the built-in Japan Trip 2026 example, the simulator camera sample, and fictional event/capsule records, not private user data. They are real native UI captures.
 - Describe PhaseRoll as a photo album journal app, not an "all-in-one memory app".
 - Do not present Android timing or unannounced capabilities as confirmed.

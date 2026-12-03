@@ -10,9 +10,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
       images: [
-        `${SITE_URL}/screenshots/example-phase-list.png`,
-        `${SITE_URL}/screenshots/example-timeline.png`,
-        `${SITE_URL}/screenshots/example-diary.png`,
+        `${SITE_URL}/screenshots/01-phases.webp`,
+        `${SITE_URL}/screenshots/04-timeline.webp`,
+        `${SITE_URL}/screenshots/02-diary-memories.webp`,
       ],
     },
     {

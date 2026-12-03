@@ -243,7 +243,7 @@ export function BestPhotoAlbumJournalApps() {
           the story in text or as a voice recording. That per-photo story is the
           main thing that separates PhaseRoll from diary-style apps, where audio
           and text attach to a whole entry. Pro adds sub-phases, guided
-          journals, milestones, chapter goals, weekly reflections, and Future
+          journals, milestones, goals, weekly reflections, and Future
           Capsules, which are notes or voice messages that open on a future
           date.
         </p>

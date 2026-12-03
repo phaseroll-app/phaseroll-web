@@ -33,7 +33,7 @@ function proFeatures(memoryBookPrice: string): Feature[] {
       description: "Mark the firsts, little wins, and turning points in each chapter.",
     },
     {
-      name: "Chapter goals",
+      name: "Goals",
       description: "Set few intentions for your chapter and choose by when you want to make them happen.",
     },
     {
@@ -127,7 +127,7 @@ export function Pricing({ market }: PricingProps) {
           <p className="body measure-52">
             Photos, videos, the stories behind them, and monthly recaps are
             free. Go Pro for
-            sub-phases, journals, milestones, chapter goals, weekly reflections,
+            sub-phases, journals, milestones, goals, weekly reflections,
             Future Capsules, and nostalgic Camera Styles.
           </p>
         </div>

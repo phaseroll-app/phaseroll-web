@@ -54,7 +54,7 @@ export default function TermsPage() {
           <h2>Your content</h2>
           <p>
             You retain ownership of the photos, videos, voice notes, journals,
-            milestones, chapter goals, reflections, capsule messages, captions,
+            milestones, goals, reflections, capsule messages, captions,
             and other content you add to PhaseRoll. You grant
             PhaseRoll a limited, worldwide license to host, process, reproduce,
             and display that content only as needed to provide, secure, and
@@ -70,7 +70,7 @@ export default function TermsPage() {
         <section className="info-page__section">
           <h2>Personal memories, goals, and reflections</h2>
           <p>
-            Journals, milestones, chapter goals, and weekly reflections help you
+            Journals, milestones, goals, and weekly reflections help you
             record and revisit your own story. You choose the intentions and
             deadlines for a chapter, whether to save a completed goal as a
             milestone, and whether to answer a reflection in text or voice with an

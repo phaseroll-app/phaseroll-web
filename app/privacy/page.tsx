@@ -24,7 +24,7 @@ export default function PrivacyPage() {
           <h2>Overview</h2>
           <p>
             PhaseRoll helps you organize photos, videos, voice notes, journals,
-            milestones, chapter goals, weekly reflections, and the stories behind
+            milestones, goals, weekly reflections, and the stories behind
             your memories. It also supports invite-only Roll Calls and Future
             Capsules. This policy explains what information these features process,
             where it is stored, and the choices available to you.
@@ -41,7 +41,7 @@ export default function PrivacyPage() {
             <li>
               Content and organization data you create, including Phases,
               sub-phases, journals, milestones, captions, dates, voice notes and
-              their transcripts, and chapter goals with deadlines and completion
+              their transcripts, and goals with deadlines and completion
               status.
             </li>
             <li>
@@ -107,9 +107,9 @@ export default function PrivacyPage() {
         </section>
 
         <section className="info-page__section">
-          <h2>Chapter goals and weekly reflections</h2>
+          <h2>Goals and weekly reflections</h2>
           <p>
-            Chapter goals store your intentions, deadlines, time zones, and
+            Goals store your intentions, deadlines, time zones, and
             completion status alongside your Phase. If you choose to turn a
             completed goal into a milestone, you can edit the draft before saving
             it. Weekly reflections use the week&apos;s memories to help you look

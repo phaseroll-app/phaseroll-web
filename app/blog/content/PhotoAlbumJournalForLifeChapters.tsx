@@ -179,7 +179,7 @@ export function PhotoAlbumJournalForLifeChapters() {
           couple. PhaseRoll&apos;s <strong>Roll Call</strong>{" "}is a shared event
           album. Up to 50 guests join from a link, for free, and add their
           photos, videos, and notes to one album. It&apos;s a one-time $25
-          purchase per event. You can also set Pro chapter goals together, like
+          purchase per event. You can also set Pro goals together, like
           &ldquo;visit Japan&rdquo; or &ldquo;learn to cook paella&rdquo;, and
           watch them become milestones.
         </p>
